@@ -57,5 +57,10 @@ You could create serializer for any classes implemented full Bukkit Configuratio
 object FooSerializer: YAMLConfigurationBasedSerializer<Foo>(Foo::class.java)
 ```
 
+To use the serializers you need to add `UseSerializers` annotation for the file:
+```kotlin
+@file:UseSerializers(OfflinePlayerSerializer::class)
+```
+
 ### Advance
 `client` instance will always lazy. So it will not try to connect database if no addon accessed it.
