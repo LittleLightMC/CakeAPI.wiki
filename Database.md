@@ -56,3 +56,6 @@ You could create serializer for any classes implemented full Bukkit Configuratio
 ```kotlin
 object FooSerializer: YAMLConfigurationBasedSerializer<Foo>(Foo::class.java)
 ```
+
+### Advance
+`client` instance will always lazy. So it will not try to connect database if no addon accessed it.
